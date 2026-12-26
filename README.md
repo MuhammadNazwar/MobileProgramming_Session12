@@ -102,13 +102,13 @@ Anda dapat mengunduh source code proyek atau file installer aplikasi melalui tau
 
 ## 8. Dokumentasi dan Demo
 ### A. Tampilan
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/3862a613-ccee-4516-8f47-5a15b6e57436" />
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/0355f310-6c2e-4042-af07-51da3eea3620" />
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/7f0fc77f-8eb1-4847-b5ab-b63f8c7bf61c" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/3862a613-ccee-4516-8f47-5a15b6e57436" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/0355f310-6c2e-4042-af07-51da3eea3620" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/7f0fc77f-8eb1-4847-b5ab-b63f8c7bf61c" />
 
 ### B. Histori Percakapan & API Key
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/0976c6b9-55db-4f4f-a0f9-973c75d259ab" />
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/b88fe498-f3d2-4aa0-bc22-e0f564314dcc" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/0976c6b9-55db-4f4f-a0f9-973c75d259ab" />
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/b88fe498-f3d2-4aa0-bc22-e0f564314dcc" />
 
 ---
 
